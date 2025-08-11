@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>UNCHK — Prototype</title>
+  <meta name="description" content="Prototype de site style UNCHK — responsive, accessible et prêt à l'emploi">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="wrap">
+      <a href="#home" class="brand" aria-label="Accueil">
+        <img src="assets/logo.png" alt="Logo" class="logo">
+        <span class="brand-name">UNCHK</span>
+      </a>
+
+      <button id="navToggle" class="nav-toggle" aria-controls="mainNav" aria-expanded="false" aria-label="Ouvrir le menu">
+        ☰
+      </button>
+
+      <nav id="mainNav" class="main-nav" role="navigation">
+        <ul>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#team">Équipe</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="cta">Postuler</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero" aria-label="Présentation">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>Créez un site comme UNCHK — optimisé et prêt à exécuter</h1>
+          <p class="lead">Modèle HTML / CSS / JS simple, responsive et accessible. Copie les fichiers et exécute directement dans VS Code.</p>
+          <p class="actions">
+            <a href="#contact" class="btn">Contact</a>
+            <a href="#services" class="btn btn-ghost">Voir services</a>
+          </p>
+
+          <ul class="features">
+            <li>✅ Responsive</li>
+            <li>✅ Accessibilité ARIA</li>
+            <li>✅ Formulaire utilisable (mailto)</li>
+            <li>✅ Code simple à modifier</li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <img src="assets/hero.jpg" alt="Aperçu site" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="wrap section">
+      <h2>À propos</h2>
+      <p>Ce modèle corrige les erreurs communes : structure sémantique, contraste, images non optimisées et formulaires non accessibles.</p>
+    </section>
+
+    <section id="services" class="wrap section bg-light">
+      <h2>Services</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Audit & correction</h3>
+          <p>Accessibilité, SEO et performance.</p>
+        </article>
+        <article class="card">
+          <h3>Design & UI</h3>
+          <p>Responsive, animations légères, palette soignée.</p>
+        </article>
+        <article class="card">
+          <h3>Déploiement</h3>
+          <p>Instructions pour Netlify / Vercel / GitHub Pages.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="team" class="wrap section">
+      <h2>L'équipe</h2>
+      <div class="team-grid">
+        <div class="member"><div class="avatar">A</div><h4>Ali</h4><p>Dev</p></div>
+        <div class="member"><div class="avatar">F</div><h4>Fatou</h4><p>Design</p></div>
+        <div class="member"><div class="avatar">M</div><h4>Mamadou</h4><p>Ops</p></div>
+        <div class="member"><div class="avatar">A</div><h4>Aïcha</h4><p>Prod</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap section bg-light">
+      <h2>Contact</h2>
+      <p>Le formulaire ouvre le client mail (utilisable sans backend).</p>
+
+      <form id="contactForm" aria-label="Formulaire de contact">
+        <label for="name" class="sr-only">Nom</label>
+        <input id="name" name="name" type="text" placeholder="Ton nom" required>
+
+        <label for="email" class="sr-only">Email</label>
+        <input id="email" name="email" type="email" placeholder="ton.email@example.com" required>
+
+        <label for="message" class="sr-only">Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Ton message" required></textarea>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Envoyer</button>
+          <button type="button" id="resetBtn" class="btn btn-ghost">Effacer</button>
+        </div>
+
+        <div id="formStatus" role="status" aria-live="polite" class="form-status"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> UNCHK-style — Tous droits réservés.</p>
+      <nav class="footer-nav"><a href="#">Mentions</a> · <a href="#">Confidentialité</a></nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
